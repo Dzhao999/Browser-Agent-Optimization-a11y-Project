@@ -1,0 +1,27 @@
+{
+    "sites": [
+      "custom"
+    ],
+    "task_id": 0,
+    "require_login": false,
+    "storage_state": null,
+    "start_url": "https://agent-port-agent.vercel.app/",
+    "geolocation": null,
+    "intent_template": "Purchase a medium white shirt and tell me the order number",
+    "instantiation_dict": {},
+    "intent": "purchase_medium_white_shirt_and_tell_me_the_order_number",
+    "require_reset": false,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "exact_match": "ORD-2024-001"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "",
+      "reference_answer_raw_annotation": "ORD-2024-001"
+    },
+    "intent_template_id": 0
+}

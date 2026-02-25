@@ -1,0 +1,25 @@
+{
+    "sites": [],
+    "task_id": 0,
+    "require_login": false,
+    "storage_state": null,
+    "start_url": "https://www.abercrombie.com/shop/us",
+    "geolocation": null,
+    "intent_template": "How much is the Men's Loose Linen-Blend Pull-On Pant?",
+    "instantiation_dict": {},
+    "intent": "how_much_is_the_men_s_loose_linen_blend_pull_on_pant",
+    "require_reset": false,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "exact_match": "80"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "",
+      "reference_answer_raw_annotation": "80"
+    },
+    "intent_template_id": 0
+}

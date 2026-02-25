@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: a11y-backend
+    env: python
+    pythonVersion: "3.11"
+    plan: free
+    branch: main
+    buildCommand: "pip install --upgrade pip && pip install -r requirements_backend.txt && playwright install --with-deps"
+    startCommand: "gunicorn --bind 0.0.0.0:$PORT --workers 1 --timeout 300 --log-level debug --access-logfile - --error-logfile - backend_api:app"
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false 

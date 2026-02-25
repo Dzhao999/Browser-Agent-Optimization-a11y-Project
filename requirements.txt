@@ -1,0 +1,49 @@
+aiohappyeyeballs==2.6.1
+aiohttp==3.12.13
+aiolimiter==1.2.1
+aiosignal==1.3.2
+annotated-types==0.7.0
+attrs==25.3.0
+beartype==0.12.0
+Brotli @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_f7i0oxypt6/croot/brotli-split_1736182464088/work
+certifi @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_50bk79gkw_/croot/certifi_1745939223061/work/certifi
+charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
+evaluate==0.4.3
+filelock==3.18.0
+Flask==3.1.1
+frozenlist==1.7.0
+fsspec==2025.5.1
+greenlet @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_3fdrsxa1og/croot/greenlet_1733860082149/work
+gymnasium==1.1.1
+hf-xet==1.1.4
+huggingface-hub==0.33.0
+idna==3.10
+multidict==6.5.0
+nltk==3.9.1
+numpy @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_203cjxahp8/croot/numpy_and_numpy_base_1747238033141/work/dist/numpy-2.2.5-cp313-cp313-macosx_11_0_arm64.whl#sha256=b2d6fa488ee01b68bd316154338a2b6da8f6096b11292d8c6a872a9632eb7494
+openai==0.27.0
+packaging==25.0
+pillow==11.2.1
+playwright==1.32.1
+propcache==0.3.2
+pydantic==2.11.7
+pydantic_core==2.33.2
+pyee @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_cezqn28hai/croot/pyee_1740410060471/work
+PySocks @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/pysocks_1728586068722/work
+PyYAML==6.0.2
+regex @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_87pebw_aae/croot/regex_1736541331314/work
+requests @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_ee45nsd33z/croot/requests_1730999134038/work
+safetensors==0.5.3
+setuptools==72.1.0
+text-generation==0.7.0
+tiktoken==0.9.0
+tokenizers==0.21.1
+tqdm==4.67.1
+transformers==4.52.4
+types-tqdm==4.67.0.20250516
+typing-inspection==0.4.1
+typing_extensions @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_0b3jpv_f79/croot/typing_extensions_1734714864260/work
+urllib3 @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_8dwi5l2dj0/croot/urllib3_1737133640453/work
+-e git+ssh://git@github.com/kazumah1/a11y.git@75ec684fef8fb899eca37bf998d8d86fd114de37#egg=webarena
+wheel==0.45.1
+yarl==1.20.1
